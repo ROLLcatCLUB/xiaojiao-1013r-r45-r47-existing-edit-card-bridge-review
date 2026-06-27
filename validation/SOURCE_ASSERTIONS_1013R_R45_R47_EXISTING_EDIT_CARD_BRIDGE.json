@@ -1,0 +1,11 @@
+{
+  "syntax": "syntax_ok scripts=11",
+  "editPanelReadsFieldPatch": true,
+  "r36PolishReadsModelPatch": true,
+  "modelButtonUsesExistingCard": true,
+  "generatedSurfaceExisting": true,
+  "renderMainOnlyBridge": "function renderR45R47MainCandidate(candidate, quality, comparison, beforeText) {\n        if (!candidate) return;\n        bridgeR45R47CandidateToExistingEdit(candidate, quality, comparison, beforeText);\n      }",
+  "noOldBlueOutputPhrase": true,
+  "noModelGenerationStrong": true
+}
+

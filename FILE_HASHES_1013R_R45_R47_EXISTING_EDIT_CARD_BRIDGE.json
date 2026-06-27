@@ -1,0 +1,81 @@
+{
+  "hash_scope": "all package files except this hash file itself",
+  "algorithm": "SHA256",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "artifacts/prep_room_page_copy_binds_unified_package_1013R_R21_CURRENT.html",
+      "bytes": 1157989,
+      "sha256": "f1b9c5a55a50699f22c0fd025aa726b3fee30d7e0dffda9f4cd187761833b5af"
+    },
+    {
+      "path": "GPT_REVIEW_PROMPT_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+      "bytes": 1938,
+      "sha256": "0be4f2a775fa2d7654210effd9a5c80f77489d12d1718748e991fc2b964ea0cc"
+    },
+    {
+      "path": "README_GPT_REVIEW_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+      "bytes": 3021,
+      "sha256": "012c03bf3807498d36373b3ee83caf35509c1866d4123bac0819133a349469f7"
+    },
+    {
+      "path": "REVIEW_PACKAGE_INDEX_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+      "bytes": 2974,
+      "sha256": "e5e2d9af013ac20bb5800fcbb74e16521c385cfc472f5e0053328dd39438e62d"
+    },
+    {
+      "path": "REVIEW_PACKAGE_MANIFEST_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+      "bytes": 2566,
+      "sha256": "1025e1443e50d9c45e60d23c319226275b5450a63ad65da6d763fce8c93b9ba7"
+    },
+    {
+      "path": "SESSION_CONTEXT_FROM_CURRENT_CONVERSATION_1013R_R45_R47.md",
+      "bytes": 4743,
+      "sha256": "0c0225e2018fca239479e33e2e8258e00ce25f4a53025a8b568011eb7d5f4ed9"
+    },
+    {
+      "path": "source_refs/1013R_R17_render_blocks_protocol.md",
+      "bytes": 1274,
+      "sha256": "645bbb432e10c369d2f0ea4fde5069f849139a976b76291f6a11ef62f0ac6f52"
+    },
+    {
+      "path": "source_refs/prep_room_in_page_model_quality_loop_1013R_R45_R47.py",
+      "bytes": 24919,
+      "sha256": "b9abc6032affd07f3360905c13d9d5ec650e47d77ad3bf04e7d029d9ee9bd8b4"
+    },
+    {
+      "path": "source_refs/prep_room_lesson_reasoning_contract_1013E.py",
+      "bytes": 50740,
+      "sha256": "bad5853aaa013227560c1f46837ac3a999e977ab97c476939a0bd9727e975362"
+    },
+    {
+      "path": "source_refs/prep_room_single_lesson_viewmodel_1013R_R10.py",
+      "bytes": 13079,
+      "sha256": "777cb8ca4eb6981b62c666302d8886d553d4bc3d90dde7ca9e6b3cd93aecc96e"
+    },
+    {
+      "path": "source_refs/prep_room_unified_viewmodel_1013R_R15.py",
+      "bytes": 8784,
+      "sha256": "05896016d4ccd3a7a9890460c27a41701e09886dabbdd3f0597d2f427d00c367"
+    },
+    {
+      "path": "source_refs/previous_R45_R47_result.json",
+      "bytes": 2390,
+      "sha256": "230c08bb66e73ba9ac0f95e3f5c986d615fc64aa8d16256bb92b36da6f7a1289"
+    },
+    {
+      "path": "validation/API_GENERATE_VALIDATION_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+      "bytes": 2041,
+      "sha256": "ad012fbec95c18e09c140a0bac4619a7e4db80dddff495c40960bcd17d6a4a1f"
+    },
+    {
+      "path": "validation/SOURCE_ASSERTIONS_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+      "bytes": 497,
+      "sha256": "a96954bc435c745e8f55e88574b5e79cfe55632457637e27b5b0c02c0c0cc992"
+    }
+  ]
+}

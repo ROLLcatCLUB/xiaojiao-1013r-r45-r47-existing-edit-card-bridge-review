@@ -1,0 +1,65 @@
+{
+  "package_id": "1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE_GPT_REVIEW",
+  "created_for": "GPT review of current-session correction from disconnected blue cards to existing edit-card bridge",
+  "local_root": "D:/Documents/SmartEdu/xiaobei-core/outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE_GPT_REVIEW",
+  "stage": "1013R_R45_R47_IN_PAGE_MODEL_QUALITY_LOOP_INTEGRATION",
+  "primary_review_entry": "README_GPT_REVIEW_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+  "copy_paste_prompt": "GPT_REVIEW_PROMPT_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+  "session_context": "SESSION_CONTEXT_FROM_CURRENT_CONVERSATION_1013R_R45_R47.md",
+  "manifest": "REVIEW_PACKAGE_MANIFEST_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+  "target_page_artifact": "artifacts/prep_room_page_copy_binds_unified_package_1013R_R21_CURRENT.html",
+  "validation": {
+    "api_generate_validation": "validation/API_GENERATE_VALIDATION_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+    "source_assertions": "validation/SOURCE_ASSERTIONS_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+    "syntax": "syntax_ok scripts=11",
+    "api_patch_count": 3,
+    "first_patch_target": {
+      "target_section": "teaching_process",
+      "target_step_id": "intro",
+      "target_field": "teacher_action"
+    }
+  },
+  "included_files": [
+    ".gitattributes",
+    "README_GPT_REVIEW_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+    "SESSION_CONTEXT_FROM_CURRENT_CONVERSATION_1013R_R45_R47.md",
+    "GPT_REVIEW_PROMPT_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+    "REVIEW_PACKAGE_MANIFEST_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.md",
+    "REVIEW_PACKAGE_INDEX_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+    "FILE_HASHES_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+    "artifacts/prep_room_page_copy_binds_unified_package_1013R_R21_CURRENT.html",
+    "source_refs/prep_room_in_page_model_quality_loop_1013R_R45_R47.py",
+    "source_refs/prep_room_lesson_reasoning_contract_1013E.py",
+    "source_refs/prep_room_single_lesson_viewmodel_1013R_R10.py",
+    "source_refs/prep_room_unified_viewmodel_1013R_R15.py",
+    "source_refs/1013R_R17_render_blocks_protocol.md",
+    "source_refs/previous_R45_R47_result.json",
+    "validation/API_GENERATE_VALIDATION_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json",
+    "validation/SOURCE_ASSERTIONS_1013R_R45_R47_EXISTING_EDIT_CARD_BRIDGE.json"
+  ],
+  "forbidden_upload": [
+    ".env",
+    "api_keys",
+    "provider_tokens",
+    "feishu_credentials",
+    "browser_profiles",
+    "database_dumps",
+    "vector_indexes",
+    "student_private_data",
+    "full_xiaobei_core_repo",
+    "node_modules",
+    "__pycache__",
+    "unrelated_dirty_worktree_files"
+  ],
+  "boundary": {
+    "teacher_review_required": true,
+    "review_status": "pending_teacher_review",
+    "applied": false,
+    "formal_apply_allowed": false,
+    "database_written": false,
+    "memory_written": false,
+    "feishu_written": false,
+    "main_repo_pushed": false
+  }
+}
+

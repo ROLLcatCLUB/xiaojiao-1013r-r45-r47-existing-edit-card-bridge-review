@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "stage": "1013R_R45_R47_IN_PAGE_MODEL_QUALITY_LOOP_INTEGRATION",
+  "candidate_type": "teaching_process_cleanup",
+  "patch_count": 3,
+  "first_patch": {
+    "field_patch_id": "teaching_process_cleanup_intro_teacher_action",
+    "target_section": "teaching_process",
+    "target_step_id": "intro",
+    "target_field": "teacher_action",
+    "before_summary": "出示自然图片和教材页，引导学生找变化。",
+    "after_candidate": "先出示教材页和自然渐变图，让学生沿色带说出颜色从哪里到哪里、明暗或鲜灰如何变化。",
+    "reasoning_basis": [
+      "先把观察任务说清楚，避免学生只说好看。"
+    ],
+    "impact_scope": [
+      "大屏需要一张自然渐变图",
+      "学生回答形成本课观察证据"
+    ],
+    "teacher_review_required": true,
+    "formal_apply_performed": false
+  },
+  "review_status": "pending_teacher_review",
+  "applied": false,
+  "quality_total_score": 28,
+  "provider_called": true,
+  "boundary": {
+    "stage": "1013R_R45_R47_IN_PAGE_MODEL_QUALITY_LOOP_INTEGRATION",
+    "sandbox_only": true,
+    "provider_call_allowed": true,
+    "model_call_allowed": true,
+    "provider_called": true,
+    "model_called": true,
+    "formal_apply_allowed": false,
+    "formal_apply_performed": false,
+    "save_allowed": false,
+    "save_performed": false,
+    "export_allowed": false,
+    "export_performed": false,
+    "archive_allowed": false,
+    "archive_performed": false,
+    "database_write_allowed": false,
+    "database_written": false,
+    "feishu_write_allowed": false,
+    "feishu_written": false,
+    "memory_write_allowed": false,
+    "memory_written": false,
+    "student_private_data_allowed": false,
+    "student_data_read": false,
+    "overwrite_original_allowed": false,
+    "original_lesson_overwritten": false,
+    "main_repo_pushed": false,
+    "R45_requires_user_review": true,
+    "in_page_integration": true,
+    "main_outcome_is_workbench_component": true,
+    "standalone_html_is_main_outcome": false
+  }
+}
+
